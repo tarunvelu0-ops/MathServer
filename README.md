@@ -1,4 +1,4 @@
-# Ex.05 Design a Website for Server Side Processing
+# Ex.03 Surface area of a Right cylinder
 ## Date:30//11/2026
 
 ## AIM:
@@ -6,10 +6,10 @@
 
 
 ## FORMULA:
-P = I<sup>2</sup>R
-<br> P --> Power (in watts)
-<br> I --> Intensity
-<br> R --> Resistance
+A = 2πRH + 2πR<sup>2</sup>
+<br> A --> Area  ( in m<sup>2</sup> )
+<br> H --> Height
+<br> R --> Radius
 
 ## DESIGN STEPS:
 
